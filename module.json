@@ -1,0 +1,23 @@
+{
+    "name": "Workflow",
+    "alias": "workflow",
+    "description": "通用工作流引擎，支持多节点审批、会签、或签",
+    "keywords": ["workflow", "approval", "process"],
+    "version": "1.0.0",
+    "type": "foundation",
+    "priority": 20,
+    "source": "local",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\Workflow\\Providers\\WorkflowServiceProvider"
+    ],
+    "files": []
+}
